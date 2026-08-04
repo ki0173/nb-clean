@@ -1,0 +1,7 @@
+{
+  "backup": true,
+  "backup_suffix": ".bak",
+  "strip_outputs": true,
+  "strip_execution_count": true,
+  "indent": 1
+}
